@@ -1,0 +1,137 @@
+.admin-page {
+  padding-bottom: 3rem;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.admin-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.admin-tabs button {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-muted);
+}
+.admin-tabs button.active {
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+}
+
+.admin-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.admin-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+.admin-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.admin-list li:last-child {
+  border-bottom: none;
+}
+.admin-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+.admin-actions button {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+.admin-actions button.danger {
+  color: var(--error);
+}
+.badge {
+  font-size: 0.75rem;
+  margin-left: 0.5rem;
+  color: var(--text-muted);
+}
+
+.project-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: var(--bg);
+  border-radius: 8px;
+}
+.project-form input,
+.project-form textarea {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text);
+}
+.form-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+.form-actions .btn {
+  border: none;
+  cursor: pointer;
+}
+
+.messages-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.messages-list li {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.messages-list li.read {
+  opacity: 0.8;
+}
+.msg-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.msg-meta strong {
+  font-size: 0.95rem;
+}
+.mark-read {
+  font-size: 0.8rem;
+  background: none;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+}
+.messages-list p {
+  margin: 0 0 0.25rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+.messages-list time {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}

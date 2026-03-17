@@ -1,0 +1,62 @@
+.projects-page h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.projects-intro {
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+.projects-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: border-color 0.2s, background 0.2s;
+}
+.project-card:hover {
+  border-color: var(--accent);
+  background: var(--bg-card-hover);
+}
+
+.project-card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+}
+
+.project-desc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin: 0 0 0.75rem;
+  line-height: 1.6;
+}
+
+.project-tech {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent);
+  margin: 0 0 1rem;
+}
+.project-tech .label {
+  color: var(--text-muted);
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem;
+}
+.project-links a {
+  font-size: 0.9rem;
+}
+
+.no-projects {
+  color: var(--text-muted);
+  text-align: center;
+  padding: 2rem;
+}

@@ -1,0 +1,62 @@
+spring:
+  application:
+    name: fullstack-portal-api
+  datasource:
+    url: jdbc:h2:mem:portal;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.H2Dialect
+  sql:
+    init:
+      mode: always
+
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+# JWT (cambiar en producción)
+jwt:
+  secret: ${JWT_SECRET:MiClaveSecretaMuyLargaParaFirmarTokensJWT256Bits}
+  expiration-ms: 86400000
+
+# CORS permitido para el frontend
+app:
+  cors-allowed-origins: http://localhost:5173,http://localhost:3000
+  profile:
+    name: "Full Stack Developer"
+    title: "Senior Full Stack - Spring Boot"
+    bio: "Desarrollador con experiencia en Spring Boot, APIs REST, seguridad JWT y frontend moderno. Arquitectura limpia, testing y despliegue con Docker."
+    email: contact@example.com
+    linkedin: ""
+    github: ""
+    location: ""
+
+---
+# Perfil PostgreSQL para producción
+spring:
+  config:
+    activate:
+      on-profile: prod
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:portal}
+    username: ${DB_USER:portal}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
